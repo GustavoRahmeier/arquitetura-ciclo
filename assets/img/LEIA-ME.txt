@@ -1,0 +1,5 @@
+Coloque aqui as fotos (WebP ou JPG, 2000 a 2400 px de largura).
+Cada <img> no index.html aponta para um nome de arquivo. Exemplos:
+hero-ambiente-residencial.webp, projeto-quarto-infantil.webp, retrato-arquiteta.webp
+Se usar outro nome ou extensao (.jpg, .png), edite o src da tag <img> no index.html.
+Crie tambem og-ciclo-arquitetura.jpg (1200x630) para compartilhamento.

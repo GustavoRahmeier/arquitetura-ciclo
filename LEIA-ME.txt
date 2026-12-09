@@ -1,0 +1,9 @@
+Ciclo Arquitetura - site
+  index.html            (cada foto e uma tag <img src="assets/img/...">)
+  assets/css/style.css
+  assets/js/main.js     (numero do WhatsApp em WHATSAPP; galerias em GAL)
+  assets/img/           (fotos)
+1. Salve as fotos em assets/img/.
+2. No index.html, ajuste o src de cada <img> para o nome do seu arquivo.
+3. No main.js, troque 55SEUNUMERO pelo numero do WhatsApp.
+4. Suba a pasta inteira para a hospedagem.
